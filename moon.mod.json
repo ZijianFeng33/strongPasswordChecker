@@ -1,0 +1,11 @@
+{
+  "name": "ZijianFeng33/strongPasswordChecker",
+  "version": "0.1.0",
+  "readme": "README.mbt.md",
+  "authors": ["ZijianFeng33 <f2534104638@gmail.com>"], 
+  "homepage": "https://github.com/ZijianFeng33", 
+  "repository": "",
+  "license": "Apache-2.0",
+  "description": "a library to check if the password strong enough",
+  "keywords": []
+}

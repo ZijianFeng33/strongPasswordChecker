@@ -1,0 +1,9 @@
+{
+  "is-main": true,
+  "import": [
+    {
+      "path": "ZijianFeng33/strongPasswordChecker",
+      "alias": "strongPasswordChecker"
+    }
+  ]
+}
